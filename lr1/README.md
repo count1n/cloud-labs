@@ -2,7 +2,7 @@
 
 - **Варіант технічних параметрів:** В20 (Cloudflare D1, 30 початкових записів, розмір сторінки `15`, кешування `Cache-Control: max-age=60`)
 - **Предметна область:** В17 «Готель» (`rooms` та `bookings`)
-- **Адреса розгорнутого API:** `https://lr1-hotel.<піддомен>.workers.dev`
+- **Адреса розгорнутого API:** `https://lr1-games.lr1-db.workers.dev`
 - **Платформа та технології:** Cloudflare Workers (FaaS), Cloudflare D1 (DBaaS / SQLite), JavaScript (ES Modules), Hono, Zod
 
 ---
