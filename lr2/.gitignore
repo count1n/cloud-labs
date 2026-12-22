@@ -1,0 +1,10 @@
+# пакети Node.js: відновлюються командою npm install
+node_modules/
+# локальна копія бази даних і тимчасові файли Wrangler
+.wrangler/
+# секрети
+.dev.vars
+# скомпільовані файли Python
+__pycache__/
+# паролі тестових користувачів check2.mjs
+.test-users.json
