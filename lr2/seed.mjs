@@ -19,7 +19,7 @@ async function post(path, body) {
   const response = await fetch(base + path, {
     method: "POST",
     headers: {
-      authorization: `Bearer ${process.env.ADMIN_TOKEN}`,
+      authorization: `Bearer ${process.env.ID_TOKEN}`,
       "content-type": "application/json"
     },
     body: JSON.stringify(body)
