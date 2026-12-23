@@ -1,0 +1,17 @@
+{
+	"name": "lr1-games",
+	"main": "src/index.js",
+	"compatibility_date": "2026-09-01",
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "lr1-db",
+			"database_id": "249eb94e-00d3-43ac-a916-edd6e3c89b40"
+		}
+	],
+	// Статичні файли з теки public: GET /login віддає public/login.html, код Worker для цього не потрібен.
+	"assets": { "directory": "./public" },
+	// apiKey вебзастосунку Firebase з firebaseConfig сторінки входу: не секрет; з ним Firebase перевіряє ID token.
+	"vars": { "FIREBASE_API_KEY": "AIzaSyASWPNLiVOMqYMegVkTeYWduYE_TqHAhhw" }
+	// [/region]
+}
